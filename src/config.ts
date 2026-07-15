@@ -18,7 +18,7 @@
  *    a real key to source control this way.
  */
 export const GOOGLE_MAPS_API_KEY: string =
-  import.meta.env.VITE_GOOGLE_MAPS_API_KEY || ''; // <-- or paste your key here, e.g. 'AIzaSy...'
+  import.meta.env.VITE_GOOGLE_MAPS_API_KEY || 'AIzaSyAqJJKpe1NdZZ--eFx8mbTcCMy-gOBb2Lg'; // <-- or paste your key here, e.g. 'AIzaSy...'
 
 export const isGoogleMapsConfigured = (): boolean => GOOGLE_MAPS_API_KEY.trim().length > 0;
 
